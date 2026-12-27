@@ -6,7 +6,7 @@ import telebot
 from telebot.types import InputFile
 
 BOT_TOKEN  = os.environ["9071009872:AAFPvOQpm3c-zX5E5lF8Y9VO1kPMzZNK_0k"]
-BASE_URL   = os.environ["BASE_URL"].rstrip("/")
+BASE_URL   = os.environ["links.db"].rstrip("/")
 OWNER_ID   = int(os.environ.get("9241814391", "0"))
 DB         = os.environ.get("DB_PATH", "links.db")
 PING_EVERY = int(os.environ.get("PING_EVERY", "480"))   # seconds
