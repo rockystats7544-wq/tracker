@@ -11,10 +11,10 @@ log = logging.getLogger("tracker")
 
 # ---------------- config ----------------
 
-BOT_TOKEN  = os.environ.get("9071009872:AAFPvOQpm3c-zX5E5lF8Y9VO1kPMzZNK_0k", "").strip()
+BOT_TOKEN  = os.environ.get("BOT_TOKEN", "").strip()
 BASE_URL   = os.environ.get("BASE_URL", "").rstrip("/")
-OWNER_ID   = int(os.environ.get("9241814391", "0") or 0)
-DB         = os.environ.get("links.db", "links.db")
+OWNER_ID   = int(os.environ.get("OWNER_ID", "0") or 0)
+DB         = os.environ.get("DB_PATH", "links.db")
 PING_EVERY = int(os.environ.get("PING_EVERY", "480"))
 
 if not BOT_TOKEN:
