@@ -12,7 +12,7 @@ log = logging.getLogger("tracker")
 # ---------------- config ----------------
 
 BOT_TOKEN  = os.environ.get("BOT_TOKEN", "").strip()
-BASE_URL   = os.environ.get("BASE_URL", "").rstrip("/")
+BASE_URL   = os.environ.get("https://tracker-deew.onrender.com", "").rstrip("/")
 OWNER_ID   = int(os.environ.get("OWNER_ID", "0") or 0)
 DB         = os.environ.get("DB_PATH", "links.db")
 PING_EVERY = int(os.environ.get("PING_EVERY", "480"))
