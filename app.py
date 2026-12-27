@@ -11,7 +11,7 @@ log = logging.getLogger("tracker")
 
 # ---------------- config ----------------
 
-BOT_TOKEN  = os.environ.get("9178004938:AAEs_RI6-YIU_8OtR0Cj18GXQuDWKi6tdjw", "").strip()
+BOT_TOKEN  = os.environ.get("9071009872:AAFPvOQpm3c-zX5E5lF8Y9VO1kPMzZNK_0k", "").strip()
 BASE_URL   = os.environ.get("BASE_URL", "").rstrip("/")
 OWNER_ID   = int(os.environ.get("9241814391", "0") or 0)
 DB         = os.environ.get("links.db", "links.db")
