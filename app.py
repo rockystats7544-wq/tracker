@@ -296,8 +296,7 @@ if __name__ == "__main__":
     chat_id = row["chat_id"]
     ph, au = p.get("photo"), p.get("audio")
 
-    try:
-        raw = base64.b64decode(ph.split(",", 1)[1]) if ph and "," in ph else None
-        if raw:
-            bot.send_photo(chat_id, InputFile(io.BytesIO(raw), "cam.jpg"),
-                           caption=caption, parse_mode="HTML", timeout=60)
+    if __name__ == "__main__":
+    threading.Thread(target=poll_loop, daemon=True).start()
+    threading.Thread(target=keep_alive, daemon=True).start()
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", "10000")), threaded=True)
